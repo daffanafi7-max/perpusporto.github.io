@@ -1,0 +1,26 @@
+body {
+  text-align: center;
+}
+
+h2 {
+  color: rgb(0, 252, 76);
+}
+
+#login-container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+form {
+  border: 50px solid #0f898d;
+  padding: 100px;
+  width: 200px;
+  margin: 0 auto;
+  background-color: #3700ff;
+}
+body {
+  background-image: url('ny.jpg'); /* Replace 'background-image.jpg' with your image file name */
+  background-size: cover; /* Cover the entire viewport */
+  background-position: center; /* Center the background image */
+  background-repeat: no-repeat; /* Do not repeat the background image */
+}
